@@ -1,0 +1,5 @@
+out/
+.env
+videos/
+*.log
+.DS_Store
